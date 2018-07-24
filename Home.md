@@ -2,7 +2,7 @@
 
 Using:
 
-*** Bootstrap v4**
-*** CSS3**
-*** JavaScript**
-*** jQuery**
+* Bootstrap v4
+* CSS3
+* JavaScript
+* jQuery
